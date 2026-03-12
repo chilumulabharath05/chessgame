@@ -2,14 +2,14 @@
   "version": 2,
   "builds": [
     {
-      "src": "chess.html",
+      "src": "index.html",
       "use": "@vercel/static"
     }
   ],
   "routes": [
     {
-      "src": "/(.*)",
-      "dest": "/chess.html"
+      "src": "/",
+      "dest": "/index.html"
     }
   ]
 }
